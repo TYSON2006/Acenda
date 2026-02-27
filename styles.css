@@ -1,0 +1,380 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&family=Poly:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.aa {
+  min-height: 800px;
+  width: 100%;
+  background-image: url(./image\ 7.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 7%;
+}
+
+.logo {
+  color: #fff;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+}
+
+.nav-links li {
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+}
+
+main {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.contenant {
+  height: 220px;
+  width: 900px;
+  border: 1px solid black;
+  position: absolute;
+  padding: 10px;
+  top: -180px;
+  border-radius: 30px;
+  box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+  background-color: #fff;
+}
+.boug {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 7%;
+  top: 100px;
+  position: relative;
+  border: 1px solid black;
+  border-radius: 80px;
+  top: 40px;
+}
+i {
+  font-size: 25px;
+}
+
+.wesh {
+  border-left: 1px solid rgba(0, 0, 0, 0.216);
+  padding-left: 30px;
+}
+.wesh,
+#leto {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+#h1 {
+  margin-top: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 7%;
+  text-align: center;
+  
+}
+
+.element{
+  margin: 0 auto;
+  height: 400px;
+  width: 80%;
+  text-align: center;
+}
+
+.row{
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+}
+
+.items{
+  width: 80%;
+  height: 200px;
+  padding: 40px 10px;
+
+}
+
+.element i{
+  margin-bottom: 10%;
+  background-color: aqua;
+  height: 75px;
+  width: 75px;
+  font-size: 35px;
+  border-radius: 10px;
+}
+
+.element .fa-solid{
+  padding: 20px;
+  color: antiquewhite;
+}
+
+.items h3{
+  padding-bottom: 10px;
+  text-align: center;
+  font-size: 35px;
+}
+.ii{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 45px;
+}
+.ii{
+  position: relative;
+  display: block;
+}
+
+.solo{
+  display: flex;
+  justify-content: space-between;
+  
+
+}
+#paul{
+  display: contents;
+  position: relative;
+  justify-content: center;
+  top: 25px;
+}
+ 
+.reservation h3 {
+  width: 80%;
+  margin: auto;
+  text-align: center;
+  padding: 19px 0px 10px;
+  font-size: 55px;
+  margin: 0 auto;
+
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 0px 0px 15px 0px;
+}
+
+.card {
+  width: 260px;
+}
+
+.img-wrapper {
+  position: relative;
+}
+
+.img-wrapper img {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 10px;
+  background-color: #414c5b;
+  opacity: 0.8;
+  border-radius: 8px;
+  padding: 4px 8px;
+  color: #fff;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.info span {
+  font-size: 17px;
+  font-weight: 500;
+  padding: 5px 0;
+}
+
+.elemnt3 {
+  color: #0e0d0da6;
+  font-size: 14px;
+}
+
+.btn1 {
+  display: flex;
+  align-items: center; /* centre verticalement */
+  justify-content: center; /* centre horizontalement le texte */
+  gap: 8px; /* espace entre "See all" et la flèche */
+  margin: 30px auto; /* centre le bouton dans la page */
+  width: 168px;
+  height: 48px;
+  text-decoration: none;
+  border-radius: 35px;
+  border: 1px solid #a9a9a985;
+}
+
+.btn1 a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.hero1 {
+  background-image: url(ressources/Images/image\ 13.png);
+  background-position: center;
+  background-size: cover;
+  padding: 65px 115px;
+  color: #fff;
+  height: 850px;
+}
+
+.hero1 h1 {
+  font-size: 100px;
+  font-weight: 900;
+  margin: 0px;
+  padding-top: 80px;
+}
+
+/* .hero1 hr{
+  border: 1px solid #fff;
+} */
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin: 24px 0;
+}
+
+.left {
+  max-width: 400px;
+}
+
+.left p {
+  margin-bottom: 180px;
+}
+.btn2 {
+  background: white;
+  color: black;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 35px;
+  font-size: 16px;
+}
+
+  
+
+
+.right {
+  display: flex;
+  gap: 45px;
+}
+
+.dstination img {
+  width: 100%;
+  height: 370px;
+  object-fit: cover;
+  border-radius: 45px;
+  display: block;
+  padding: 10px 0;
+}
+
+.dstination span {
+  display: block;
+  font-size: 20px;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.news {
+  padding: 40px 60px;
+}
+
+.news-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.arrows {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+/* Grille des 3 cartes */
+.news-grid {
+  display: flex;
+  gap: 24px;
+}
+
+/* Carte */
+.malogusto {
+  flex: 1;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.news-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.news-body {
+  padding: 20px;
+}
+.news-body {
+  padding: 20px;
+}
+
+.news-body span {
+  color: #888;
+  font-size: 14px;
+}
+
+.news-body h3 {
+  margin: 8px 0;
+  font-size: 20px;
+}
+
+.news-body p {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.news-body a {
+  color: #000;
+  font-weight: 600;
+  text-decoration: none;
+  background-repeat: no-repeat;
+}
